@@ -60,7 +60,7 @@ export function Navbar() {
                   <DropdownMenuSeparator />
                   <DropdownMenuItem render={<Link href="/profile" />}>
                     <User className="mr-2 h-4 w-4" />
-                    Profile
+                    Profile Menu
                   </DropdownMenuItem>
                   <DropdownMenuSeparator />
                   <DropdownMenuItem onClick={logout}>
